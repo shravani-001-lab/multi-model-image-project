@@ -1,0 +1,5 @@
+[
+  {"query": "a cat on indoor furniture", "notes": "Expect cat image near top"},
+  {"query": "snow-covered mountain", "notes": "Expect mountain landscape near top"},
+  {"query": "red performance car", "notes": "Expect sports car image near top"}
+]

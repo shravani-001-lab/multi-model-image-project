@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-model-image-project"
+version = "0.1.0"
+description = "Multimodal image-text search using CLIP embeddings"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.1.0",
+  "transformers>=4.37.0",
+  "Pillow>=10.0.0",
+  "numpy>=1.24.0",
+  "tqdm>=4.66.0",
+  "streamlit>=1.31.0",
+  "matplotlib>=3.8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["multi_model_image_project*"]
